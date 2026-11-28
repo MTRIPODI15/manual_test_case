@@ -1,44 +1,44 @@
-# Bug Report #1
+# Reporte de Bug #1
 
-### Field	Value
-
-|ID|BUG-01|
+| Campo | Valor |
 |:--:|:--:|
-|Title|	Financial loss caused by allowing a transfer exceeding the account balance|
-|Related| TC-02|
-|Severity|	Critical|
-|Priority|	High|
-|Environment|	ParaBank demo - 05052026|
-|Reported by|	Richard Tripodi|
+| ID | BUG-01 |
+| Título | Pérdida financiera por permitir una transferencia que supera el saldo de la cuenta |
+| Relacionado | TC-02 |
+| Severidad | Crítica |
+| Prioridad | Alta |
+| Entorno | Demo de ParaBank - 05/05/2026 |
+| Reportado por | Richard Tripodi |
 
-### Preconditions
+### Precondiciones
 
-You must have access to two active accounts and a balance in at least one of them to make a transfer.
+Contar con acceso a dos cuentas activas y con saldo en al menos una de ellas para poder realizar una transferencia.
 
-### Steps to reproduce
-1. Log in and write down the balance of Account A. [Evidence TC_2_1](https://github.com/MTRIPODI15/manual_test_case/blob/main/images/TC_2_1.png)
-2. Go to Transfer Funds.
-3. Enter an amount 1.00 higher than the balance of Account A. [Evidence TC_2_2](https://github.com/MTRIPODI15/manual_test_case/blob/main/images/TC_2_2.png)
-4. Select Account A as source and Account B as destination.
-5. Click Transfer. [Evidence TC_2_3](https://github.com/MTRIPODI15/manual_test_case/blob/main/images/TC_2_3.png)
+### Pasos para reproducir
 
-### Expected result
+1. Iniciar sesión y anotar el saldo de la Cuenta A. [Evidencia TC_2_1](https://github.com/MTRIPODI15/manual_test_case/blob/main/images/TC_2_1.png)
+2. Ir a Transfer Funds.
+3. Ingresar un monto 1.00 mayor que el saldo de la Cuenta A. [Evidencia TC_2_2](https://github.com/MTRIPODI15/manual_test_case/blob/main/images/TC_2_2.png)
+4. Seleccionar la Cuenta A como origen y la Cuenta B como destino.
+5. Hacer clic en Transfer. [Evidencia TC_2_3](https://github.com/MTRIPODI15/manual_test_case/blob/main/images/TC_2_3.png)
 
-The transfer is rejected with a clear message about insufficient funds.
-The balances of Account A and Account B do not change.
-No new entries appear in the activity of either account.
+### Resultado esperado
 
-### Actual result
+- La transferencia se rechaza con un mensaje claro de fondos insuficientes.
+- Los saldos de la Cuenta A y de la Cuenta B no cambian.
+- No aparecen movimientos nuevos en ninguna de las dos cuentas.
 
-Unsuccessful result. It was evidenced that the system allowed transfers to be made despite having insufficient funds. It processed the credits and debits without taking the balance limit into account. A possible reason is that the account may have an overdraft transfer facility (unbacked), but this needs to be verified.
+### Resultado obtenido
 
-### Impact
+Resultado fallido. Se evidenció que el sistema permitió realizar la transferencia aun sin fondos suficientes: procesó el débito y el crédito sin tener en cuenta el límite del saldo. Una posible causa es que la cuenta tenga habilitado un giro en descubierto (sobregiro sin respaldo de fondos), pero esto debe verificarse.
 
-Money, balances, customers, compliance.
+### Impacto
 
-### Evidence
+Dinero, saldos, clientes y cumplimiento normativo.
 
-Screenshots:
-1. [Evindence TC_2_1](https://github.com/MTRIPODI15/manual_test_case/blob/main/images/TC_2_1.png)
-2. [Evindence TC_2_2](https://github.com/MTRIPODI15/manual_test_case/blob/main/images/TC_2_2.png)
-3. [Evindence TC_2_3](https://github.com/MTRIPODI15/manual_test_case/blob/main/images/TC_2_3.png)
+### Evidencia
+
+Capturas de pantalla:
+1. [Evidencia TC_2_1](https://github.com/MTRIPODI15/manual_test_case/blob/main/images/TC_2_1.png)
+2. [Evidencia TC_2_2](https://github.com/MTRIPODI15/manual_test_case/blob/main/images/TC_2_2.png)
+3. [Evidencia TC_2_3](https://github.com/MTRIPODI15/manual_test_case/blob/main/images/TC_2_3.png)
