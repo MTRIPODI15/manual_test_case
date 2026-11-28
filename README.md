@@ -1,33 +1,33 @@
 # manual_test_case
-Manual testing project for the Transfer Funds feature of ParaBank, a public demo banking application.
+Proyecto de testing manual de la funcionalidad Transferir Fondos (Transfer Funds) de ParaBank, una aplicación bancaria pública de demostración.
 
-## ParaBank – Manual Testing: Transfer Funds
+## ParaBank – Testing Manual: Transferir Fondos
 
-This project shows how I plan and design tests for a banking feature, using a risk-based approach.
+Este proyecto muestra cómo planifico y diseño pruebas para una funcionalidad bancaria, con un enfoque basado en riesgos.
 
-| File | Description |
+| Archivo | Descripción |
 |:--:|:--:|
-|  [TEST_PLAN.md](https://github.com/MTRIPODI15/manual_test_case/blob/main/test_plan.md)	| Test plan: scope, approach, risks, environment, entry and exit criteria |
-| [TEST_CASES.md](https://github.com/MTRIPODI15/manual_test_case/blob/main/test_plan.md) |	5 manual test cases: 1 end-to-end and 4 functional (positive and negative) |
-| [Bug_report_1.md](https://github.com/MTRIPODI15/manual_test_case/blob/main/Bug_report_1.md) | Bug Report |
-| [Bug_report_2.md](https://github.com/MTRIPODI15/manual_test_case/blob/main/Bug_report_2.md) | Bug Report |
-| [Bug_report_3.md](https://github.com/MTRIPODI15/manual_test_case/blob/main/Bug_report_3.md) | Bug Report |
-| [Bug_report_4.md](https://github.com/MTRIPODI15/manual_test_case/blob/main/Bug_report_4.md) | Bug Report |
+| [TEST_PLAN.md](https://github.com/MTRIPODI15/manual_test_case/blob/main/test_plan.md) | Plan de pruebas |
+| [TEST_CASES.md](https://github.com/MTRIPODI15/manual_test_case/blob/main/test_plan.md) | Test Cases |
+| [Bug_report_1.md](https://github.com/MTRIPODI15/manual_test_case/blob/main/Bug_report_1.md) | Reporte de bug |
+| [Bug_report_2.md](https://github.com/MTRIPODI15/manual_test_case/blob/main/Bug_report_2.md) | Reporte de bug |
+| [Bug_report_3.md](https://github.com/MTRIPODI15/manual_test_case/blob/main/Bug_report_3.md) | Reporte de bug |
+| [Bug_report_4.md](https://github.com/MTRIPODI15/manual_test_case/blob/main/Bug_report_4.md) | Reporte de bug |
 
-# Why this feature? 
-Fund transfers move real money. A defect here can cause:
+# ¿Por qué esta funcionalidad?
+Las transferencias de fondos mueven dinero real. Un defecto en esta área puede causar:
 
-Economic loss for the customer or the bank
-Wrong balances and accounting differences
-Reputational damage and regulatory issues
+- Pérdidas económicas para el cliente o el banco
+- Saldos incorrectos y diferencias contables
+- Daño reputacional y problemas regulatorios
 
-For this reason, the test design focuses on business rules (balance, accounts, amounts) and not only on the user interface.
+Por este motivo, el diseño de las pruebas se enfoca en las reglas de negocio (saldo, cuentas, montos) y no solo en la interfaz de usuario.
 
-Approach
+## Enfoque
 
-1 end-to-end case that covers the main business flow: login, transfer, and verification of balances and account activity.
-4 functional cases that cover input validation and business rules with negative scenarios.
+- 1 caso end-to-end que cubre el flujo de negocio principal: login, transferencia y verificación de saldos y movimientos de la cuenta.
+- 4 casos funcionales que cubren validaciones de datos de entrada y reglas de negocio con escenarios negativos.
 
-Author
+## Autor
 
-Matias Tripodi – Manual QA | Functional Analyst – Banking and Fintech | Email: matiasrtripodi@gmail.com
+Matias Tripodi – QA Manual | Analista Funcional – Banca y Fintech | Email: matiasrtripodi@gmail.com
