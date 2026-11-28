@@ -8,7 +8,7 @@
 | Severidad | Crítica |
 | Prioridad | Alta |
 | Entorno | Demo de ParaBank - 05/05/2026 |
-| Reportado por | Richard Tripodi |
+| Reportado por | Matias Tripodi |
 
 ### Precondiciones
 
