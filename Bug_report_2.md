@@ -1,41 +1,35 @@
-# Bug Report #2
+# Reporte de Bug #2
 
-### Field	Value
-
-|ID|BUG-02|
+| Campo | Valor |
 |:--:|:--:|
-|Title|	Incorrect message|
-|Related| TC-02|
-|Severity|	Trivial|
-|Priority|	High |
-|Environment|	ParaBank demo - 05052026|
-|Reported by|	Richard Tripodi|
+| ID | BUG-02 |
+| Título | Mensaje incorrecto |
+| Relacionado | TC-02 |
+| Severidad | Trivial |
+| Prioridad | Alta |
+| Entorno | Demo de ParaBank - 05/05/2026 |
+| Reportado por | Matias Tripodi |
 
-### Preconditions
+### Precondiciones
 
-You must have access to two enabled accounts to make transfers.
+Contar con acceso a dos cuentas habilitadas para realizar transferencias.
 
-### Steps to reproduce
-1. Log in and go to Transfer Funds.
-2. Leave the amount field empty.[Evidence TC_3_1](https://github.com/MTRIPODI15/manual_test_case/blob/main/images/TC_3_1.png)
-3. Select Account A as source and Account B as destination.
-4. Click Transfer.[Evidence TC_3_2](https://github.com/MTRIPODI15/manual_test_case/blob/main/images/TC_3_2.png)
+### Pasos para reproducir
 
-### Expected result
+1. Iniciar sesión e ir a Transfer Funds.
+2. Dejar vacío el campo del monto. [Evidencia TC_3_1](https://github.com/MTRIPODI15/manual_test_case/blob/main/images/TC_3_1.png)
+3. Seleccionar la Cuenta A como origen y la Cuenta B como destino.
+4. Hacer clic en Transfer. [Evidencia TC_3_2](https://github.com/MTRIPODI15/manual_test_case/blob/main/images/TC_3_2.png)
 
-A validation message asks the user to enter an amount.
-The transfer is not processed and the balances do not change.
+### Resultado esperado
 
-### Actual result
+- Un mensaje de validación le pide al usuario que ingrese un monto.
+- La transferencia no se procesa y los saldos no cambian.
 
-Unsuccessful result. The system response is not as expected, although it functionally prevents monetary losses.
+### Resultado obtenido
 
-### Impact
+Resultado fallido. La respuesta del sistema no es la esperada, aunque a nivel funcional impide pérdidas de dinero.
 
-Customers, compliance.
+### Impacto
 
-### Evidence
-
-Screenshots:
-1. [Evidence TC_3_1](https://github.com/MTRIPODI15/manual_test_case/blob/main/images/TC_3_1.png)
-2. [Evidence TC_3_2](https://github.com/MTRIPODI15/manual_test_case/blob/main/images/TC_3_2.png)
+Clientes y
