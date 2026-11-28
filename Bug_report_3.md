@@ -1,43 +1,42 @@
-# Bug Report #3
+# Reporte de Bug #3
 
-### Field	Value
-
-|ID|BUG-03|
+| Campo | Valor |
 |:--:|:--:|
-|Title|	Transfers to be made with negative values and zero amounts|
-|Related| TC-04|
-|Severity|	Critical|
-|Priority|	Medium |
-|Environment|	ParaBank demo - 05052026|
-|Reported by|	Richard Tripodi|
+| ID | BUG-03 |
+| Título | Se permiten transferencias con montos negativos y con monto cero |
+| Relacionado | TC-04 |
+| Severidad | Crítica |
+| Prioridad | Media |
+| Entorno | Demo de ParaBank - 05/05/2026 |
+| Reportado por | Matias Tripodi |
 
-### Preconditions
+### Precondiciones
 
-You must have access to two enabled accounts to make transfers.
+Contar con acceso a dos cuentas habilitadas para realizar transferencias.
 
-### Steps to reproduce
+### Pasos para reproducir
 
-1. Log in and go to Transfer Funds.
-2. Enter the first value from the test data.
-3. Select Account A as source and Account B as destination.
-4. Click Transfer.
-5. Repeat steps 2 to 4 for each value.
+1. Iniciar sesión e ir a Transfer Funds.
+2. Ingresar el primer valor de los datos de prueba.
+3. Seleccionar la Cuenta A como origen y la Cuenta B como destino.
+4. Hacer clic en Transfer.
+5. Repetir los pasos 2 a 4 con cada valor.
 
-### Expected result
+### Resultado esperado
 
-For each value, the system shows a validation message.
-No transfer is processed and the balances do not change.
+- Para cada valor, el sistema muestra un mensaje de validación.
+- No se procesa ninguna transferencia y los saldos no cambian.
 
-### Actual result
+### Resultado obtenido
 
-Unsuccessful result. The system allows transfers to be made with negative values and zero amounts.
+Resultado fallido. El sistema permite realizar transferencias con montos negativos y con monto cero.
 
-### Impact
+### Impacto
 
-Money, balance, customers, compliance.
+Dinero, saldos, clientes y cumplimiento normativo.
 
-### Evidence
+### Evidencia
 
-Screenshots:
-1. [Evidence TC_4_1](https://github.com/MTRIPODI15/manual_test_case/blob/main/images/TC_4_1.png)
-2. [Evidence TC_4_2](https://github.com/MTRIPODI15/manual_test_case/blob/main/images/TC_4_2.png)
+Capturas de pantalla:
+1. [Evidencia TC_4_1](https://github.com/MTRIPODI15/manual_test_case/blob/main/images/TC_4_1.png)
+2. [Evidencia TC_4_2](https://github.com/MTRIPODI15/manual_test_case/blob/main/images/TC_4_2.png)
