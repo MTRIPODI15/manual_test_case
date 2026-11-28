@@ -1,74 +1,75 @@
-# Test Plan – Transfer Funds (ParaBank)
-### 1. Objective
+# Plan de Pruebas – Transferir Fondos
 
-Verify that a registered customer can transfer money between their own accounts, and that the system applies the business rules correctly: valid amounts, available balance, and correct update of balances and account activity.
+### 1. Objetivo
 
-### 2. Scope
+Verificar que un cliente registrado pueda transferir dinero entre sus propias cuentas, y que el sistema aplique correctamente las reglas de negocio: montos válidos, saldo disponible y actualización correcta de los saldos y de los movimientos de las cuentas.
 
-Transfer Funds page
-Accounts Overview (to verify balances)
-Account Activity (to verify debit and credit entries)
+### 2. Alcance
 
-### 3. Test approach
+- Página Transfer Funds (Transferir Fondos)
+- Accounts Overview (Resumen de Cuentas), para verificar saldos
+- Account Activity (Movimientos de la Cuenta), para verificar débitos y créditos
 
-Risk-based testing. Cases are prioritized by business impact:
+### 3. Enfoque de pruebas
 
-| Priority |	Criteria |
+Testing basado en riesgos. Los casos se priorizan según el impacto en el negocio:
+
+| Prioridad | Criterio |
 |:--:|:--:|
-|High |	A failure can cause wrong balances or loss of money |
-|Medium |	A failure allows invalid data but does not move money |
-|Low |	Cosmetic or usability issues |
+| Alta | Una falla puede generar saldos incorrectos o pérdida de dinero |
+| Media | Una falla permite datos inválidos, pero no mueve dinero |
+| Baja | Problemas estéticos o de usabilidad |
 
-Test types:
+Tipos de prueba:
 
-End-to-end: the full business flow, from login to verification of balances and activity.
-Functional – positive: valid inputs produce the expected result.
-Functional – negative: invalid inputs or forbidden operations are rejected.
+- **End-to-end:** el flujo de negocio completo, desde el login hasta la verificación de saldos y movimientos.
+- **Funcional – positiva:** datos de entrada válidos producen el resultado esperado.
+- **Funcional – negativa:** datos de entrada inválidos u operaciones no permitidas son rechazados.
 
-### 4. Risks
+### 4. Riesgos
 
-| Risk |	Impact |	Mitigation |
+| Riesgo | Impacto | Mitigación |
 |:--:|:--:|:--:|
-| Transfer is allowed without enough balance |	High | negative balance, economic loss	TC-02 |
-| Debit is applied but credit is not (or the opposite) |	High | accounting difference	 verifies both accounts TC-01 |
-| Invalid amounts are accepted (empty, negative, text) |	Medium | data corruption	TC-03, TC-04 |
-| Transfer to the same account creates fake movements |	Medium | wrong activity history	TC-05 |
-| Demo database is reset during testing	| Low | test data lost	Create test data at the start of each session |
+| Se permite una transferencia sin saldo suficiente | Alto – saldo negativo, pérdida económica | TC-02 |
+| Se aplica el débito pero no el crédito (o al revés) | Alto – diferencia contable | TC-01 (verifica ambas cuentas) |
+| Se aceptan montos inválidos (vacío, negativo, texto) | Medio – corrupción de datos | TC-03, TC-04 |
+| Una transferencia a la misma cuenta genera movimientos ficticios | Medio – historial de movimientos incorrecto | TC-05 |
+| La base de datos de la demo se reinicia durante las pruebas | Bajo – pérdida de datos de prueba | Crear los datos de prueba al inicio de cada sesión |
 
-### 5. Test environment
+### 5. Entorno de pruebas
 
-Application: ParaBank public demo – https://parabank.parasoft.com
-Browser: Google Chrome
-Test data: a new user created with the Register option, with at least two accounts (the second one created with "Open New Account")
+- **Aplicación:** demo pública de ParaBank – https://parabank.parasoft.com
+- **Navegador:** Google Chrome
+- **Datos de prueba:** un usuario nuevo creado con la opción Register, con al menos dos cuentas (la segunda creada con "Open New Account")
 
-Note: the demo database can be reset at any time, so test data must be created before each execution.
+**Nota:** la base de datos de la demo puede reiniciarse en cualquier momento, por lo que los datos de prueba deben crearse antes de cada ejecución.
 
-### 6. Entry criteria
-   
-The application is available
-A test user exists with at least two accounts with known balances
+### 6. Criterios de entrada
 
-### 7. Exit criteria
-   
-100% of the test cases were executed
-All High priority defects are reported with evidence
-Execution results are documented in TEST_CASES.md
+- La aplicación está disponible
+- Existe un usuario de prueba con al menos dos cuentas con saldos conocidos
 
-### 8. Defect severity
-    
-| Severity	| Description |
+### 7. Criterios de salida
+
+- Se ejecutó el 100% de los casos de prueba
+- Todos los defectos de prioridad Alta están reportados con evidencia
+- Los resultados de la ejecución están documentados en TEST_CASES.md
+
+### 8. Severidad de defectos
+
+| Severidad | Descripción |
 |:--:|:--:|
-| Critical	| Wrong balances  money lost or created |
-| Major	| Business rule not applied but no money moved |
-| Minor	| Wrong message or validation workaround exists |
-| Trivial |	Cosmetic issue |
+| Crítica | Saldos incorrectos – se pierde o se genera dinero |
+| Mayor | No se aplica una regla de negocio, pero no se mueve dinero |
+| Menor | Mensaje incorrecto, o existe una alternativa para la validación |
+| Trivial | Problema estético |
 
-### 9. Deliverables
+### 9. Entregables
 
-Test plan (this document)
-Test cases with execution results
-Bug reports for the defects found
+- Plan de pruebas (este documento)
+- Casos de prueba con los resultados de ejecución
+- Reportes de los defectos encontrados
 
-Author
+## Autor
 
-Matias Tripodi – Manual QA | Functional Analyst – Banking and Fintech | Email: matiasrtripodi@gmail.com
+Matias Tripodi – QA Manual | Analista Funcional – Banca y Fintech | Email: matiasrtripodi@gmail.com
